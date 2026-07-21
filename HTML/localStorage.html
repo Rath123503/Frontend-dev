@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage Example</title>
+</head>
+<body>
+    <h2>Storage Demo</h2>
+
+    <button id="saveLocal">Save to localStorage</button>
+    <button id="readLocal">Read from localStorage</button>
+    <button id="removeLocal">Read from localStorage</button>
+    <button id="clearSession">Clear sessionStorage</button>
+
+    <script>
+        //Save data to storage
+        document.getElementById('saveLocal').addEventListener('click', ()=>{
+            localStorage.setItem('username', 'anbschool');
+            sessionStorage.setItem('sessionID', 'abc123');
+            alert('Data saved!');
+        })
+
+        //Retirieve data from local
+        document.getElementById('saveLocal').addEventListener('click', ()=>{
+            const username = localStorage.getItem('username');
+            alert(`Username from localStorage: ${username}`);
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="content">Original Content</h1>
+
+    <button id="showURL">Show Current URL</button>
+    <button id="redirect">Go to Google</button>
+    <button id="openWindow">Open New Window</button>
+    <button id="changeTitle">Change Page Title</button>
+
+    <script>
+        //show current URL
+        document.getElementById('showURL').addEventListener('click', () => {
+            alert('Current URL: ' + window.location.href);
+        });
+
+        //
+        document.getElementById('redirect').addEventListener('click', () => {
+            window.location.href = 'https://www.google.com';
+        });
+
+        //
+        document.getElementById('openWindow').addEventListener('click', ()=>{
+            document.title = 'New Page Title';
+            alert('Page title changed!');
+        });
+
+        //Update content dynamically 
+        document.getElementById('changeContent').addEventListener('click', ()=>{
+            document.getElementById('content').textContent = 'Updated content!';
+        });
+    </script>
+
+</body>
+</html>

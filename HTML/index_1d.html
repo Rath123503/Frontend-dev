@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One dimensional</title>
+</head>
+<body>
+
+<script>
+
+    var str = "<table border='1' cellpadding='10'>";
+
+    str = str + "<tr style='color:red; background:black;'><th> Index </th><th> Value </th></tr>";
+
+    var a = new Array(40, 100, 1, 5, 25, 10);
+
+    for(let i = 0; i < a.length; i++){
+
+        str = str + "<tr><td>" + (i+1) + "</td><td>" + a[i] + "</td></tr>";
+    }
+
+    str = str + "</table>";
+
+    document.write(str);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remeber Me</title>
+</head>
+<body>
+    <input type="text" name="" id="nick" placeholder="Enter nickname">
+    <button id="saveBtn">Save</button>
+    <button id="loadBtn">Load</button>
+
+    <script>
+        const nick = document.getElementById("nick");
+        const saveBtn = document.getElementById("saveBtn");
+        const loadBtn = document.getElementById("loadBtn");
+
+        saveBtn.addEventListener("click", function(){
+            const value = nick.value.trim();
+            localStorage.setItem("nickname", value);
+            console.log("Saved: " + value);
+        })
+
+        loadBtn.addEventListener("click", function(){
+            const stored = localStorage.getItem("nickname");
+            if(stored){
+                console.log("LoadedL " + stored);
+            }else{
+                console.log("Nothing saved")
+            }
+        });
+    </script>
+</body>
+</html>

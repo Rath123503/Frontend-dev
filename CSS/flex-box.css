@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+}
+
+h1 {
+    margin-bottom: 16px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 16px;
+    background-color: #fff;
+    color: #333;
+    flex: 1 1 240px;
+}
+
+.highlight {
+    order: -1;
+}
